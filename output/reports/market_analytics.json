@@ -1,38 +1,63 @@
 {
   "overview": {
-    "total_jobs": 887,
-    "matched_jobs": 478,
-    "high_confidence_jobs": 170,
-    "weighted_matched_jobs": 280.31,
-    "weighted_high_confidence_jobs": 169.76,
-    "match_rate": 0.316,
-    "high_confidence_rate": 0.1914
+    "total_jobs": 1458,
+    "matched_jobs": 695,
+    "high_confidence_jobs": 303,
+    "weighted_matched_jobs": 447.95,
+    "weighted_high_confidence_jobs": 303.0,
+    "match_rate": 0.3072,
+    "high_confidence_rate": 0.2078
   },
   "locations": [
     {
       "location": "London",
-      "weighted_count": 147.9,
-      "raw_count": 267
+      "weighted_count": 257.7,
+      "raw_count": 416
     },
     {
       "location": "London, UK",
-      "weighted_count": 26.06,
-      "raw_count": 41
+      "weighted_count": 23.45,
+      "raw_count": 32
+    },
+    {
+      "location": "Bristol",
+      "weighted_count": 22.9,
+      "raw_count": 25
     },
     {
       "location": "London, England, United Kingdom",
-      "weighted_count": 7.4,
-      "raw_count": 14
+      "weighted_count": 17.4,
+      "raw_count": 31
+    },
+    {
+      "location": "Belfast, Northern Ireland",
+      "weighted_count": 7.1,
+      "raw_count": 10
     },
     {
       "location": "Manchester",
-      "weighted_count": 7.0,
+      "weighted_count": 6.5,
       "raw_count": 12
     },
     {
-      "location": "London Office",
-      "weighted_count": 6.5,
+      "location": "London, England",
+      "weighted_count": 6.2,
       "raw_count": 7
+    },
+    {
+      "location": "UK - London",
+      "weighted_count": 6.0,
+      "raw_count": 7
+    },
+    {
+      "location": "London Office",
+      "weighted_count": 5.9,
+      "raw_count": 8
+    },
+    {
+      "location": "London, United Kingdom",
+      "weighted_count": 5.2,
+      "raw_count": 13
     },
     {
       "location": "Rusholme, Manchester",
@@ -40,47 +65,57 @@
       "raw_count": 5
     },
     {
-      "location": "Manchester, Greater Manchester",
-      "weighted_count": 4.5,
-      "raw_count": 5
-    },
-    {
-      "location": "Glasgow",
-      "weighted_count": 4.2,
-      "raw_count": 5
-    },
-    {
-      "location": "Leeds",
-      "weighted_count": 3.4,
-      "raw_count": 5
-    },
-    {
-      "location": "Firswood, Manchester",
-      "weighted_count": 3.0,
-      "raw_count": 3
-    },
-    {
-      "location": "Greater Manchester",
-      "weighted_count": 3.0,
-      "raw_count": 3
-    },
-    {
       "location": "London, Greater London, United Kingdom",
-      "weighted_count": 2.5,
-      "raw_count": 4
-    },
-    {
-      "location": "Bristol",
-      "weighted_count": 2.3,
+      "weighted_count": 4.0,
       "raw_count": 6
     },
     {
-      "location": "Southwark, South East London",
+      "location": "Bristol; Cambridge; London",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "location": "Cheadle, Greater Manchester",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "location": "London (hybrid)",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "location": "Leeds",
+      "weighted_count": 2.5,
+      "raw_count": 3
+    },
+    {
+      "location": "Glasgow",
       "weighted_count": 2.2,
       "raw_count": 3
     },
     {
-      "location": "Charing Cross, Central London",
+      "location": "London Hybrid *",
+      "weighted_count": 2.0,
+      "raw_count": 4
+    },
+    {
+      "location": "Bristol, South West England",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "location": "Glasgow, Scotland",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "location": "Hillhead, Glasgow City Centre",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "location": "Holbeck, Leeds",
       "weighted_count": 2.0,
       "raw_count": 2
     },
@@ -90,72 +125,42 @@
       "raw_count": 2
     },
     {
-      "location": "UK - London",
+      "location": "St. James, Bristol",
       "weighted_count": 2.0,
       "raw_count": 2
     },
     {
-      "location": "West London",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "location": "Glasgow, Scotland",
-      "weighted_count": 1.85,
-      "raw_count": 2
-    },
-    {
-      "location": "Bristol, South West England",
-      "weighted_count": 1.7,
-      "raw_count": 4
-    },
-    {
-      "location": "South East London, London",
+      "location": "London (GB)",
       "weighted_count": 1.5,
-      "raw_count": 2
-    },
-    {
-      "location": "Portsmouth",
-      "weighted_count": 1.4,
-      "raw_count": 7
-    },
-    {
-      "location": "Camden, North West London",
-      "weighted_count": 1.2,
-      "raw_count": 2
-    },
-    {
-      "location": "Farringdon, Central London",
-      "weighted_count": 1.2,
-      "raw_count": 2
-    },
-    {
-      "location": "Holbeck, Leeds",
-      "weighted_count": 1.2,
-      "raw_count": 2
-    },
-    {
-      "location": "Southampton, Hampshire",
-      "weighted_count": 1.2,
-      "raw_count": 2
-    },
-    {
-      "location": "Bromley, South East London",
-      "weighted_count": 1.0,
-      "raw_count": 2
+      "raw_count": 3
     },
     {
       "location": "London, Greater London",
-      "weighted_count": 1.0,
+      "weighted_count": 1.5,
+      "raw_count": 3
+    },
+    {
+      "location": "Portsmouth",
+      "weighted_count": 1.2,
       "raw_count": 2
     },
     {
-      "location": "Northwood, North West London",
-      "weighted_count": 1.0,
+      "location": "South East London, London",
+      "weighted_count": 1.05,
       "raw_count": 2
     },
     {
-      "location": "Avonmouth, Bristol",
+      "location": "Brighton",
+      "weighted_count": 1.0,
+      "raw_count": 5
+    },
+    {
+      "location": "Atherton, Manchester",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Barrow Gurney, Bristol",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -165,32 +170,37 @@
       "raw_count": 1
     },
     {
+      "location": "Bristol - Welcome Building",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Bristol Depot",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
       "location": "Bristol, UK",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "Bristol; Cambridge; London",
+      "location": "Bristol; London",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "Cheadle, Greater Manchester",
+      "location": "Charing Cross, Central London",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "City of London",
+      "location": "Curdridge, Southampton",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "Farringdon, Greater London, United Kingdom",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "location": "Friern Barnet, North London",
+      "location": "Farrington Gurney, Bristol",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -200,12 +210,27 @@
       "raw_count": 1
     },
     {
-      "location": "Hunslet, Leeds",
+      "location": "Greater Manchester",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "Little London, Heathfield",
+      "location": "Greenbank, Plymouth",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Holbeton, Plymouth",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Hybrid - London",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Langbank, Port Glasgow",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -215,7 +240,12 @@
       "raw_count": 1
     },
     {
-      "location": "London (hybrid)",
+      "location": "London (Shoreditch)",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "London Fields, East London",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -225,27 +255,67 @@
       "raw_count": 1
     },
     {
-      "location": "North West London, London",
+      "location": "London/ Manchester",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "South East London",
+      "location": "Manchester, Bath)",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "South West London",
+      "location": "Old Trafford, Manchester",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "South West London, London",
+      "location": "Park, Londonderry",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "Sydenham, Belfast",
+      "location": "Portbury, Bristol",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Saltram, Plymouth",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Shaugh Prior, Plymouth",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Smithaleigh, Plymouth",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Somers Town, North West London",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "South Bank, South East London",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Stepney, East London",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "Swanmore, Southampton",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "location": "The City, Central London",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -255,29 +325,24 @@
       "raw_count": 1
     },
     {
-      "location": "Westcombe Park, South East London",
+      "location": "United Kingdom - London Office",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "location": "Farnley, Leeds",
+      "location": "London, Cyprus",
       "weighted_count": 0.85,
       "raw_count": 1
     },
     {
-      "location": "Belfast, Northern Ireland",
-      "weighted_count": 0.7,
-      "raw_count": 2
+      "location": "London, NYC",
+      "weighted_count": 0.85,
+      "raw_count": 1
     },
     {
-      "location": "Brighton",
-      "weighted_count": 0.7,
-      "raw_count": 2
-    },
-    {
-      "location": "Leeds, West Yorkshire",
-      "weighted_count": 0.7,
-      "raw_count": 2
+      "location": "United Kingdom, London",
+      "weighted_count": 0.6,
+      "raw_count": 3
     },
     {
       "location": "Ashby; London; Manchester",
@@ -285,32 +350,12 @@
       "raw_count": 1
     },
     {
-      "location": "Bermondsey, South East London",
+      "location": "Bristol, England, United Kingdom",
       "weighted_count": 0.5,
       "raw_count": 1
     },
     {
-      "location": "Brighton, East Sussex",
-      "weighted_count": 0.5,
-      "raw_count": 1
-    },
-    {
-      "location": "Chiswick, West London",
-      "weighted_count": 0.5,
-      "raw_count": 1
-    },
-    {
-      "location": "Hampton, South West London",
-      "weighted_count": 0.5,
-      "raw_count": 1
-    },
-    {
-      "location": "Hornsey, North London",
-      "weighted_count": 0.5,
-      "raw_count": 1
-    },
-    {
-      "location": "Liverpool, Merseyside",
+      "location": "LONDON, Greater London",
       "weighted_count": 0.5,
       "raw_count": 1
     },
@@ -320,27 +365,47 @@
       "raw_count": 1
     },
     {
-      "location": "London; Manchester",
+      "location": "London / Remote",
       "weighted_count": 0.5,
       "raw_count": 1
     },
     {
-      "location": "Clapham Junction, South West London",
+      "location": "London, England - Hybrid",
+      "weighted_count": 0.5,
+      "raw_count": 1
+    },
+    {
+      "location": "Southwark, South East London",
+      "weighted_count": 0.5,
+      "raw_count": 1
+    },
+    {
+      "location": "Leeds, UK",
       "weighted_count": 0.4,
       "raw_count": 2
     },
     {
-      "location": "London, United Kingdom",
+      "location": "London or remote within the UK",
       "weighted_count": 0.4,
       "raw_count": 2
     },
     {
-      "location": "Bankside, South East London",
+      "location": "UK - London Office",
+      "weighted_count": 0.4,
+      "raw_count": 2
+    },
+    {
+      "location": "Barnsbury, North London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Battersea, South West London",
+      "location": "Bedford Park, West London",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Belfast, Northern Ireland, United Kingdom",
       "weighted_count": 0.2,
       "raw_count": 1
     },
@@ -350,37 +415,67 @@
       "raw_count": 1
     },
     {
-      "location": "Bolton, Greater Manchester",
+      "location": "Brighton, East Sussex",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Central London",
+      "location": "Chislehurst, South East London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Dingle, Liverpool",
+      "location": "Cricklewood, North West London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Heywood, Greater Manchester",
+      "location": "Custom House, East London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Leamouth, East London",
+      "location": "Emersons Green, Bristol",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "London Colney, St. Albans",
+      "location": "Formby, Liverpool",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "London or remote within the UK",
+      "location": "Gunnersbury, West London",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Hampstead, North West London",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Harlesden, North West London",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Haymarket, South West London",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Headingley, Leeds",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Knightsbridge, South West London",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "location": "Little Ealing, West London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
@@ -390,32 +485,27 @@
       "raw_count": 1
     },
     {
-      "location": "Manchester, UK",
+      "location": "North Woolwich, East London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Moorgate, Central London",
+      "location": "Plymouth, South West England",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Ormeau, Belfast",
+      "location": "Redcliffe, Bristol",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Plymouth",
+      "location": "Selhurst, South East London",
       "weighted_count": 0.2,
       "raw_count": 1
     },
     {
-      "location": "Sutton, London",
-      "weighted_count": 0.2,
-      "raw_count": 1
-    },
-    {
-      "location": "UK - London Office",
+      "location": "Southampton",
       "weighted_count": 0.2,
       "raw_count": 1
     },
@@ -423,21 +513,66 @@
       "location": "United Kingdom - London",
       "weighted_count": 0.2,
       "raw_count": 1
-    },
-    {
-      "location": "United Kingdom, London",
-      "weighted_count": 0.2,
-      "raw_count": 1
-    },
-    {
-      "location": "Wimbledon, South West London",
-      "weighted_count": 0.2,
-      "raw_count": 1
     }
   ],
   "employers": [
     {
-      "company": "Ambition Europe Limited",
+      "company": "Hargreaves Lansdown",
+      "weighted_count": 18.0,
+      "raw_count": 18
+    },
+    {
+      "company": "anthropic",
+      "weighted_count": 18.0,
+      "raw_count": 18
+    },
+    {
+      "company": "Perk",
+      "weighted_count": 11.0,
+      "raw_count": 11
+    },
+    {
+      "company": "Uber eats",
+      "weighted_count": 11.0,
+      "raw_count": 11
+    },
+    {
+      "company": "Openai",
+      "weighted_count": 10.0,
+      "raw_count": 10
+    },
+    {
+      "company": "eFinancialCareers",
+      "weighted_count": 10.0,
+      "raw_count": 10
+    },
+    {
+      "company": "Graphcore",
+      "weighted_count": 9.0,
+      "raw_count": 9
+    },
+    {
+      "company": "Quantexa",
+      "weighted_count": 8.0,
+      "raw_count": 8
+    },
+    {
+      "company": "Neko Health",
+      "weighted_count": 7.0,
+      "raw_count": 7
+    },
+    {
+      "company": "databricks",
+      "weighted_count": 7.0,
+      "raw_count": 7
+    },
+    {
+      "company": "Allica Bank",
+      "weighted_count": 6.0,
+      "raw_count": 6
+    },
+    {
+      "company": "Airwallex",
       "weighted_count": 5.0,
       "raw_count": 5
     },
@@ -447,27 +582,27 @@
       "raw_count": 5
     },
     {
+      "company": "Benchling",
+      "weighted_count": 4.0,
+      "raw_count": 4
+    },
+    {
+      "company": "Carwow",
+      "weighted_count": 4.0,
+      "raw_count": 4
+    },
+    {
+      "company": "Condukt",
+      "weighted_count": 4.0,
+      "raw_count": 4
+    },
+    {
+      "company": "Goodfit",
+      "weighted_count": 4.0,
+      "raw_count": 4
+    },
+    {
       "company": "Network Plus",
-      "weighted_count": 5.0,
-      "raw_count": 5
-    },
-    {
-      "company": "databricks",
-      "weighted_count": 5.0,
-      "raw_count": 5
-    },
-    {
-      "company": "Adecco",
-      "weighted_count": 4.0,
-      "raw_count": 4
-    },
-    {
-      "company": "Optical Express",
-      "weighted_count": 4.0,
-      "raw_count": 4
-    },
-    {
-      "company": "Perk",
       "weighted_count": 4.0,
       "raw_count": 4
     },
@@ -477,12 +612,22 @@
       "raw_count": 4
     },
     {
-      "company": "Tradewind Recruitment",
+      "company": "Tonies",
       "weighted_count": 4.0,
       "raw_count": 4
     },
     {
-      "company": "Allica Bank",
+      "company": "9Fin",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "Beamery",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "Boltz",
       "weighted_count": 3.0,
       "raw_count": 3
     },
@@ -492,22 +637,22 @@
       "raw_count": 3
     },
     {
-      "company": "Condukt",
+      "company": "ETM Group",
       "weighted_count": 3.0,
       "raw_count": 3
     },
     {
-      "company": "Creative Support Ltd",
+      "company": "Hays",
       "weighted_count": 3.0,
       "raw_count": 3
     },
     {
-      "company": "FDM Group",
+      "company": "Hive Autonomy",
       "weighted_count": 3.0,
       "raw_count": 3
     },
     {
-      "company": "Hackajob Ltd",
+      "company": "M Kopa",
       "weighted_count": 3.0,
       "raw_count": 3
     },
@@ -517,47 +662,82 @@
       "raw_count": 3
     },
     {
-      "company": "Quantexa",
-      "weighted_count": 3.0,
-      "raw_count": 3
-    },
-    {
-      "company": "Robert Walters",
-      "weighted_count": 3.0,
-      "raw_count": 3
-    },
-    {
-      "company": "Salt Search",
-      "weighted_count": 3.0,
-      "raw_count": 3
-    },
-    {
-      "company": "9Fin",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "company": "Airwallex",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "company": "Axicom",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "company": "Boltz",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "company": "Freetrade",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
       "company": "Optro",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "Teleperformance",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "Together",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "Trustly",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "Woven By Toyota",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "hyperexponential",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "iwoca",
+      "weighted_count": 3.0,
+      "raw_count": 3
+    },
+    {
+      "company": "AECOM",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Cambridge Aerospace",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Clay Labs",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Delta Capita",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Hackajob Ltd",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Lupa Pets",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Manpower UK",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Neara",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Omnea",
       "weighted_count": 2.0,
       "raw_count": 2
     },
@@ -567,22 +747,12 @@
       "raw_count": 2
     },
     {
-      "company": "Pulse Healthcare",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "company": "Robert Half",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
       "company": "STACE LLP",
       "weighted_count": 2.0,
       "raw_count": 2
     },
     {
-      "company": "Supercell",
+      "company": "Tracebit",
       "weighted_count": 2.0,
       "raw_count": 2
     },
@@ -592,22 +762,27 @@
       "raw_count": 2
     },
     {
-      "company": "Xyz Reality",
+      "company": "Witherslack Group",
       "weighted_count": 2.0,
       "raw_count": 2
     },
     {
-      "company": "iwoca",
+      "company": "helsing",
       "weighted_count": 2.0,
       "raw_count": 2
     },
     {
-      "company": "Amazon",
-      "weighted_count": 1.84,
+      "company": "okta",
+      "weighted_count": 2.0,
       "raw_count": 2
     },
     {
-      "company": "Accenture",
+      "company": "ubique systems",
+      "weighted_count": 2.0,
+      "raw_count": 2
+    },
+    {
+      "company": "Accurx",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -627,12 +802,7 @@
       "raw_count": 1
     },
     {
-      "company": "Anaplan",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Anthony Gold Solicitors",
+      "company": "Algolia",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -642,42 +812,47 @@
       "raw_count": 1
     },
     {
-      "company": "Aspire People",
+      "company": "Aviva",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Aspire People Limited",
+      "company": "Awin",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "BDO",
+      "company": "Axicom",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Bidvest Noonan",
+      "company": "Barhale",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Burberry",
+      "company": "CFGI",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Corus Consultancy",
+      "company": "Catapult Sports",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Delta Capita",
+      "company": "Creative Support Ltd",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "ETM Group",
+      "company": "Electric Twin",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "company": "Endra",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -687,57 +862,17 @@
       "raw_count": 1
     },
     {
-      "company": "FirstMind",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Footasylum",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Genius Sports",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
       "company": "Genomics",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Goodman Masson",
+      "company": "Genting Casinos",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Google",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Graphcore",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Handle Recruitment",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Hayfin Capital Management",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Hays",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Hilton",
+      "company": "Hived",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -747,7 +882,7 @@
       "raw_count": 1
     },
     {
-      "company": "Immuta",
+      "company": "InMobi",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -757,7 +892,12 @@
       "raw_count": 1
     },
     {
-      "company": "Jigsaw",
+      "company": "Jones Lang LaSalle Limited",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "company": "Juicebox",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -767,32 +907,42 @@
       "raw_count": 1
     },
     {
+      "company": "Kernel",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
       "company": "Kpler",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Little Ones UK",
+      "company": "Ledgy",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Lupa Pets",
+      "company": "Liganova Mash Ltd.",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "M Kopa",
+      "company": "Marqeta Inc",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Mercator IT Solutions Ltd",
+      "company": "Mitchells & Butlers",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Morgan Stanley",
+      "company": "Mixpanel",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "company": "Mubi",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -802,7 +952,7 @@
       "raw_count": 1
     },
     {
-      "company": "Neko Health",
+      "company": "Netcraft",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -812,32 +962,27 @@
       "raw_count": 1
     },
     {
-      "company": "Nisbets",
+      "company": "Norton Rose Fulbright LLP",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Northpoint Wellbeing",
+      "company": "Options Technology",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Omnes Healthcare Limited",
+      "company": "Otis",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Park Avenue Recruitment",
+      "company": "Ramsay Health Care",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Patsnap",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "company": "Pinterest",
+      "company": "Rathbones Group Plc",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -848,6 +993,11 @@
     },
     {
       "company": "Ripple",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "company": "Robert Half",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -867,166 +1017,201 @@
       "raw_count": 1
     },
     {
+      "company": "Siteimprove",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "company": "Snyk",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
       "company": "Sonarsource",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Southwark Council",
+      "company": "Supercell",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Stack Infrastructure Emea",
+      "company": "Sylvera",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Stantec",
+      "company": "Synthesia",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Study Group",
+      "company": "Systemiq",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "The Brattle Group",
+      "company": "TRM Labs",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Tiger Recruitment",
+      "company": "Technimove",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Together",
+      "company": "Thirdfort",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Transreport Limited",
+      "company": "Turning Point",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Trustly",
+      "company": "WPP Production",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "VVB ENGINEERING  LIMITED",
+      "company": "Waracle",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Valiantys",
+      "company": "Wolseley",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "WPP Media",
+      "company": "XPO TRANSPORT SOLUTIONS UK LIMITED",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "Zoominfo",
+      "company": "Xyz Reality",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "e2e Infosys",
+      "company": "better decisions group",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "hyperexponential",
+      "company": "dataiku",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "okta",
+      "company": "e.l.f. Beauty",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "company": "PwC",
-      "weighted_count": 0.92,
+      "company": "megan's",
+      "weighted_count": 1.0,
+      "raw_count": 1
+    },
+    {
+      "company": "tripadvisor",
+      "weighted_count": 1.0,
       "raw_count": 1
     }
   ],
   "titles": [
     {
       "title": "Operations / Project Management",
-      "weighted_count": 67.47,
-      "raw_count": 110
+      "weighted_count": 109.25,
+      "raw_count": 163
     },
     {
       "title": "Other",
-      "weighted_count": 43.67,
-      "raw_count": 70
+      "weighted_count": 86.15,
+      "raw_count": 118
     },
     {
       "title": "Data / AI",
-      "weighted_count": 42.4,
-      "raw_count": 72
+      "weighted_count": 66.8,
+      "raw_count": 99
     },
     {
       "title": "Software Engineering",
-      "weighted_count": 24.4,
-      "raw_count": 51
+      "weighted_count": 45.7,
+      "raw_count": 80
     },
     {
       "title": "Sales",
-      "weighted_count": 18.25,
-      "raw_count": 28
+      "weighted_count": 26.7,
+      "raw_count": 41
     },
     {
       "title": "Cybersecurity / InfoSec",
-      "weighted_count": 16.0,
-      "raw_count": 30
-    },
-    {
-      "title": "Finance / Accounting",
-      "weighted_count": 10.4,
-      "raw_count": 17
-    },
-    {
-      "title": "Education / Teaching",
-      "weighted_count": 8.1,
-      "raw_count": 15
-    },
-    {
-      "title": "Nursing / Care",
-      "weighted_count": 7.25,
-      "raw_count": 9
-    },
-    {
-      "title": "Marketing",
-      "weighted_count": 6.15,
-      "raw_count": 11
+      "weighted_count": 22.15,
+      "raw_count": 39
     },
     {
       "title": "Administration / Office",
-      "weighted_count": 6.12,
-      "raw_count": 15
+      "weighted_count": 18.65,
+      "raw_count": 32
+    },
+    {
+      "title": "Finance / Accounting",
+      "weighted_count": 13.0,
+      "raw_count": 19
+    },
+    {
+      "title": "Marketing",
+      "weighted_count": 8.75,
+      "raw_count": 16
     },
     {
       "title": "Legal",
-      "weighted_count": 4.6,
-      "raw_count": 8
+      "weighted_count": 7.6,
+      "raw_count": 12
     },
     {
-      "title": "Creative / Media",
-      "weighted_count": 4.4,
+      "title": "DevOps / Cloud",
+      "weighted_count": 6.1,
+      "raw_count": 9
+    },
+    {
+      "title": "Consulting",
+      "weighted_count": 4.75,
       "raw_count": 7
     },
     {
-      "title": "Hospitality",
-      "weighted_count": 2.7,
+      "title": "Nursing / Care",
+      "weighted_count": 3.6,
+      "raw_count": 10
+    },
+    {
+      "title": "Banking / Financial Services",
+      "weighted_count": 3.35,
+      "raw_count": 5
+    },
+    {
+      "title": "Creative / Media",
+      "weighted_count": 3.3,
+      "raw_count": 8
+    },
+    {
+      "title": "Logistics / Supply Chain",
+      "weighted_count": 3.2,
       "raw_count": 4
+    },
+    {
+      "title": "Operations",
+      "weighted_count": 3.15,
+      "raw_count": 7
+    },
+    {
+      "title": "Manufacturing / Production",
+      "weighted_count": 2.85,
+      "raw_count": 3
     },
     {
       "title": "HR / Recruitment",
@@ -1034,37 +1219,22 @@
       "raw_count": 5
     },
     {
-      "title": "Logistics / Supply Chain",
-      "weighted_count": 2.0,
-      "raw_count": 2
-    },
-    {
-      "title": "DevOps / Cloud",
-      "weighted_count": 1.9,
+      "title": "Education / Teaching",
+      "weighted_count": 2.4,
       "raw_count": 4
     },
     {
-      "title": "Consulting",
-      "weighted_count": 1.55,
-      "raw_count": 3
+      "title": "Public Sector / Government",
+      "weighted_count": 1.5,
+      "raw_count": 2
     },
     {
-      "title": "Operations",
-      "weighted_count": 1.55,
-      "raw_count": 3
-    },
-    {
-      "title": "Banking / Financial Services",
-      "weighted_count": 1.2,
-      "raw_count": 3
-    },
-    {
-      "title": "Construction",
+      "title": "Civil Engineering",
       "weighted_count": 1.0,
       "raw_count": 1
     },
     {
-      "title": "Customer Support / Success",
+      "title": "Construction",
       "weighted_count": 1.0,
       "raw_count": 1
     },
@@ -1084,22 +1254,12 @@
       "raw_count": 1
     },
     {
-      "title": "Public Sector / Government",
-      "weighted_count": 1.0,
-      "raw_count": 1
-    },
-    {
-      "title": "Skilled Trades",
-      "weighted_count": 0.5,
-      "raw_count": 1
-    },
-    {
-      "title": "Transport",
-      "weighted_count": 0.5,
-      "raw_count": 1
-    },
-    {
       "title": "Allied Health",
+      "weighted_count": 0.6,
+      "raw_count": 3
+    },
+    {
+      "title": "Customer Support / Success",
       "weighted_count": 0.2,
       "raw_count": 1
     },
@@ -1109,7 +1269,12 @@
       "raw_count": 1
     },
     {
-      "title": "Real Estate / Property",
+      "title": "Hospitality",
+      "weighted_count": 0.2,
+      "raw_count": 1
+    },
+    {
+      "title": "Transport",
       "weighted_count": 0.2,
       "raw_count": 1
     }
@@ -1117,82 +1282,72 @@
   "routes": [
     {
       "route": "Skilled Worker",
-      "weighted_count": 206.85,
-      "raw_count": 374
+      "weighted_count": 284.45,
+      "raw_count": 481
     },
     {
       "route": "Global Business Mobility: Senior or Specialist Worker",
-      "weighted_count": 63.76,
-      "raw_count": 90
+      "weighted_count": 153.5,
+      "raw_count": 201
     },
     {
       "route": "Scale-up",
-      "weighted_count": 5.0,
-      "raw_count": 5
+      "weighted_count": 6.0,
+      "raw_count": 6
     },
     {
       "route": "Global Business Mobility: Graduate Trainee",
-      "weighted_count": 2.0,
-      "raw_count": 4
-    },
-    {
-      "route": "Creative Worker",
-      "weighted_count": 1.7,
-      "raw_count": 4
-    },
-    {
-      "route": "Charity Worker",
-      "weighted_count": 1.0,
-      "raw_count": 1
+      "weighted_count": 4.0,
+      "raw_count": 7
     }
   ],
   "seniority": [
     {
       "level": "Standard",
-      "weighted_count": 126.8,
-      "raw_count": 211
+      "weighted_count": 194.3,
+      "raw_count": 285
     },
     {
       "level": "Leadership",
-      "weighted_count": 109.09,
-      "raw_count": 177
+      "weighted_count": 173.45,
+      "raw_count": 266
     },
     {
       "level": "Senior",
-      "weighted_count": 38.5,
-      "raw_count": 80
+      "weighted_count": 73.6,
+      "raw_count": 128
     },
     {
       "level": "Entry",
-      "weighted_count": 5.92,
-      "raw_count": 10
+      "weighted_count": 6.6,
+      "raw_count": 16
     }
   ],
   "scores": [
     {
       "label": "1.00 exact_normalized",
-      "weighted_count": 167.0,
-      "raw_count": 167
+      "weighted_count": 303.0,
+      "raw_count": 303
     },
     {
       "label": "0.50 recruiter_or_ambiguous",
-      "weighted_count": 54.5,
-      "raw_count": 109
+      "weighted_count": 79.5,
+      "raw_count": 159
     },
     {
       "label": "0.20 substring_only",
-      "weighted_count": 34.8,
-      "raw_count": 174
+      "weighted_count": 40.8,
+      "raw_count": 204
     },
     {
       "label": "0.85 fuzzy_strong",
-      "weighted_count": 21.25,
-      "raw_count": 25
+      "weighted_count": 24.65,
+      "raw_count": 29
     },
     {
       "label": "0.92 alias_table",
-      "weighted_count": 2.76,
-      "raw_count": 3
+      "weighted_count": 0.0,
+      "raw_count": 0
     }
   ]
 }
