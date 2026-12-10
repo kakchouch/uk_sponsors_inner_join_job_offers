@@ -1,7 +1,7 @@
 # Market Analytics
 
-Last research run (UTC): 2026-12-07T13:27:20.181185+00:00
-Generated at: 2026-12-07T13:27:20.181185+00:00
+Last research run (UTC): 2026-12-10T18:13:08.949268+00:00
+Generated at: 2026-12-10T18:13:08.949268+00:00
 
 ## Scope
 
@@ -9,19 +9,19 @@ Generated at: 2026-12-07T13:27:20.181185+00:00
 - Analytics are computed on unique jobs deduplicated by title + company + location.
 - Every analytics entry, chart, and category table is weighted by the match quality score.
 - A 1.00 exact match contributes 1.00 to analytics totals, while lower-confidence rows contribute proportionally less.
-- Raw matched rows before deduplication: 1080
-- Unique matched jobs: 695
+- Raw matched rows before deduplication: 691
+- Unique matched jobs: 446
 - Search locations: London, Glasgow, Manchester, Leeds, Liverpool, Bristol, Southampton, Brighton, Plymouth, Portsmouth, Belfast
 
 ## Overview
 
-- Total jobs fetched: 1458
-- Unique matched jobs: 695
-- High-confidence unique jobs: 303
-- Weighted matched jobs: 447.95
-- Weighted high-confidence jobs: 303.00
-- Weighted match rate: 30.72%
-- Weighted high-confidence rate: 20.78%
+- Total jobs fetched: 789
+- Unique matched jobs: 446
+- High-confidence unique jobs: 204
+- Weighted matched jobs: 287.45
+- Weighted high-confidence jobs: 204.00
+- Weighted match rate: 36.43%
+- Weighted high-confidence rate: 25.86%
 
 ## Charts
 
@@ -55,71 +55,72 @@ All charts below use quality-score-weighted totals rather than raw row counts.
 
 | Location | Weighted score | Raw jobs |
 |---|---|---|
-| London | 257.70 | 416 |
-| London, UK | 23.45 | 32 |
-| Bristol | 22.90 | 25 |
-| London, England, United Kingdom | 17.40 | 31 |
-| Belfast, Northern Ireland | 7.10 | 10 |
-| Manchester | 6.50 | 12 |
-| London, England | 6.20 | 7 |
-| UK - London | 6.00 | 7 |
-| London Office | 5.90 | 8 |
-| London, United Kingdom | 5.20 | 13 |
+| London | 156.80 | 238 |
+| London, UK | 13.30 | 16 |
+| Bristol | 9.50 | 14 |
+| London, England, United Kingdom | 6.40 | 11 |
+| Leeds | 5.80 | 9 |
+| Rusholme, Manchester | 5.00 | 5 |
+| Manchester | 4.60 | 9 |
+| London, United Kingdom | 3.20 | 7 |
+| East London | 3.20 | 4 |
+| West London | 3.10 | 6 |
 
 ## Top Employers (High Confidence)
 
 | Company | Weighted score | Raw jobs |
 |---|---|---|
-| Hargreaves Lansdown | 18.00 | 18 |
-| anthropic | 18.00 | 18 |
-| Perk | 11.00 | 11 |
-| Uber eats | 11.00 | 11 |
-| Openai | 10.00 | 10 |
-| eFinancialCareers | 10.00 | 10 |
+| Uber eats | 13.00 | 13 |
 | Graphcore | 9.00 | 9 |
-| Quantexa | 8.00 | 8 |
-| Neko Health | 7.00 | 7 |
-| databricks | 7.00 | 7 |
+| eFinancialCareers | 9.00 | 9 |
+| Nebius | 8.00 | 8 |
+| Spotify | 8.00 | 8 |
+| Adecco | 6.00 | 6 |
+| Ambition Europe Limited | 5.00 | 5 |
+| Condukt | 5.00 | 5 |
+| Flock | 5.00 | 5 |
+| Perk | 5.00 | 5 |
 
 ## Top Job Title Families
 
 | Title Family | Weighted score | Raw jobs |
 |---|---|---|
-| Operations / Project Management | 109.25 | 163 |
-| Other | 86.15 | 118 |
-| Data / AI | 66.80 | 99 |
-| Software Engineering | 45.70 | 80 |
-| Sales | 26.70 | 41 |
-| Cybersecurity / InfoSec | 22.15 | 39 |
-| Administration / Office | 18.65 | 32 |
-| Finance / Accounting | 13.00 | 19 |
-| Marketing | 8.75 | 16 |
-| Legal | 7.60 | 12 |
+| Other | 66.80 | 93 |
+| Operations / Project Management | 54.80 | 86 |
+| Data / AI | 36.80 | 60 |
+| Sales | 22.30 | 34 |
+| Software Engineering | 21.90 | 31 |
+| Administration / Office | 15.65 | 20 |
+| Cybersecurity / InfoSec | 10.10 | 20 |
+| DevOps / Cloud | 6.40 | 9 |
+| Nursing / Care | 6.00 | 14 |
+| Consulting | 5.45 | 9 |
 
 ## Visa Routes
 
 | Route | Weighted score | Raw jobs |
 |---|---|---|
-| Skilled Worker | 284.45 | 481 |
-| Global Business Mobility: Senior or Specialist Worker | 153.50 | 201 |
-| Scale-up | 6.00 | 6 |
-| Global Business Mobility: Graduate Trainee | 4.00 | 7 |
+| Skilled Worker | 189.25 | 328 |
+| Global Business Mobility: Senior or Specialist Worker | 91.00 | 105 |
+| Creative Worker | 4.00 | 8 |
+| Global Business Mobility: Graduate Trainee | 3.00 | 4 |
+| Charity Worker | 0.20 | 1 |
 
 ## Title Seniority
 
 | Seniority | Weighted score | Raw jobs |
 |---|---|---|
-| Standard | 194.30 | 285 |
-| Leadership | 173.45 | 266 |
-| Senior | 73.60 | 128 |
-| Entry | 6.60 | 16 |
+| Standard | 133.95 | 205 |
+| Leadership | 96.40 | 153 |
+| Senior | 50.70 | 71 |
+| Entry | 6.40 | 17 |
 
 ## Match Quality Breakdown
 
 | Label | Weighted score | Raw jobs |
 |---|---|---|
-| 1.00 exact_normalized | 303.00 | 303 |
-| 0.50 recruiter_or_ambiguous | 79.50 | 159 |
-| 0.20 substring_only | 40.80 | 204 |
-| 0.85 fuzzy_strong | 24.65 | 29 |
+| 1.00 exact_normalized | 204.00 | 204 |
+| 0.50 recruiter_or_ambiguous | 53.00 | 106 |
+| 0.20 substring_only | 26.20 | 131 |
+| 0.85 fuzzy_strong | 4.25 | 5 |
 | 0.92 alias_table | 0.00 | 0 |
